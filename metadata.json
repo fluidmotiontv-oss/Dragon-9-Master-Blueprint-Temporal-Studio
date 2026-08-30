@@ -1,0 +1,16 @@
+{
+  "name": "Dragon 9 Master Blueprint & Temporal Studio",
+  "description": "Unified sovereign engine for the Dragon Nine ecosystem. Features a real-time D9 temporal clock (54-minute hours, 26.667-hour cycles), 90/9/1 Sovereign Split economic calculator, Fluid Motion TV broadcast deck, Harmony Notes system, and a TypeScript/JSON manifest compiler.",
+  "requestFramePermissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "unlimitedStorage"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API",
+    "MAJOR_CAPABILITY_REALTIME_DATA_STREAM",
+    "MAJOR_CAPABILITY_WEBSOCKET_MESH_GATEWAY",
+    "MAJOR_CAPABILITY_LOCAL_SOVEREIGN_STORAGE"
+  ]
+}
